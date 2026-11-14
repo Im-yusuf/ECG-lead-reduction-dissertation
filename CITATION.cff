@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below."
+title: "ECG Lead Reduction for Multi-label ECG Classification"
+type: software
+authors:
+  - family-names: Demir
+    given-names: Yusuf
+repository-code: "https://github.com/Im-yusuf/ECG-lead-reduction-dissertation"
+abstract: >-
+  Trains a 1D ResNet with squeeze-and-excitation and a CNN-LSTM on 35,053
+  12-lead ECGs from the PhysioNet/CinC Challenge 2020 (CPSC 2018, Georgia and
+  PTB-XL) across six lead subsets, and uses Integrated Gradients to measure
+  which leads the models rely on. Four leads (I, II, V1, V5) keep 99.7% to 99.9%
+  of 12-lead macro AUROC.
+keywords:
+  - ECG
+  - electrocardiogram
+  - lead reduction
+  - deep learning
+  - PyTorch
+  - explainable AI
+  - integrated gradients
+preferred-citation:
+  type: thesis
+  thesis-type: "BSc dissertation"
+  title: "ECG Lead Reduction for Multi-label ECG Classification"
+  authors:
+    - family-names: Demir
+      given-names: Yusuf
+  year: 2026
+  url: "https://github.com/Im-yusuf/ECG-lead-reduction-dissertation"

@@ -1,0 +1,1 @@
+"""Configuration constants shared across preprocessing, training, and analysis."""
